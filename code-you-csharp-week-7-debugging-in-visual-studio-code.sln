@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "code-you-csharp-week-7-debugging-in-visual-studio-code", "code-you-csharp-week-7-debugging-in-visual-studio-code.csproj", "{D3AA9593-31FE-EE2E-76D7-0FF8FD86860C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D3AA9593-31FE-EE2E-76D7-0FF8FD86860C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3AA9593-31FE-EE2E-76D7-0FF8FD86860C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3AA9593-31FE-EE2E-76D7-0FF8FD86860C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3AA9593-31FE-EE2E-76D7-0FF8FD86860C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0F3FD08B-5B07-4D70-AE7B-87A2D9B00698}
+	EndGlobalSection
+EndGlobal
